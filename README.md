@@ -1,7 +1,8 @@
-"Banner Pictus" <img src="https://github.com/user-attachments/assets/cc8e5b84-deb4-4dd2-92ac-417f64061d3f" alt="Banner Pictus" width="100%" />
-Pictus Editor
+<img src="https://github.com/user-attachments/assets/cc8e5b84-deb4-4dd2-92ac-417f64061d3f" alt="Banner Pictus" width="100%" />
 
-🖌️ Editor de imagens, arte digital e criação gráfica
+**Pictus Editor**
+
+**Editor de imagens, arte digital e criação gráfica**
 
 O Pictus Editor é um aplicativo de edição e criação de imagens desenvolvido como uma Progressive Web App (PWA), com foco em funcionamento offline, personalização e uma experiência de uso intuitiva.
 
@@ -11,7 +12,7 @@ Seu desenvolvimento prioriza a estabilidade, a precisão visual e a compatibilid
 
 ---
 
-🚀 Sobre o Projeto
+**Sobre o Projeto**
 
 O Pictus nasceu com a proposta de oferecer um ambiente próprio para criação e edição de imagens, sem depender constantemente de serviços online.
 
@@ -19,9 +20,9 @@ Mais do que um editor convencional, o projeto busca integrar diferentes etapas d
 
 A interface está sendo desenvolvida com atenção especial à personalização, à acessibilidade dos recursos e à consistência visual, mantendo o espaço de trabalho como protagonista.
 
-✨ Principais recursos
+*✨Principais recursos*
 
-🎨 Edição e criação de imagens
+**Edição e criação de imagens**
 
 - Área de trabalho baseada em canvas.
 - Ferramentas de desenho e manipulação de imagens.
@@ -31,7 +32,7 @@ A interface está sendo desenvolvida com atenção especial à personalização,
 - Recursos voltados à edição de pixel art.
 - Manipulação de cores e efeitos.
 
-📁 Biblioteca e gerenciamento de arquivos
+**Biblioteca e gerenciamento de arquivos**
 
 - Biblioteca para acesso aos projetos.
 - Galeria visual para organização e visualização de imagens.
@@ -39,7 +40,7 @@ A interface está sendo desenvolvida com atenção especial à personalização,
 - Organização por pastas e categorias.
 - Gerenciamento de projetos e arquivos de imagem.
 
-🧩 Interface e personalização
+**Interface e personalização**
 
 - Interface gráfica própria.
 - Elementos visuais personalizáveis.
@@ -47,7 +48,7 @@ A interface está sendo desenvolvida com atenção especial à personalização,
 - Organização flexível das ferramentas.
 - Experiência adaptada para diferentes tamanhos de tela.
 
-📱 Compatibilidade e funcionamento
+**Compatibilidade e funcionamento**
 
 - Arquitetura baseada em Progressive Web App (PWA).
 - Desenvolvimento voltado ao funcionamento offline.
@@ -56,7 +57,7 @@ A interface está sendo desenvolvida com atenção especial à personalização,
 
 ---
 
-🛠️ Desenvolvimento
+**Desenvolvimento**
 
 O Pictus está em desenvolvimento ativo. Suas funcionalidades e sua interface passam por melhorias contínuas, com prioridade para estabilidade, precisão e consistência.
 
@@ -68,7 +69,7 @@ A versão Beta pública ainda não foi lançada.
 
 ---
 
-🎯 Objetivo
+**Objetivo**
 
 Construir um ambiente de criação gráfica independente, personalizável e acessível, que permita organizar projetos e trabalhar com imagens em um único espaço de trabalho.
 
@@ -77,4 +78,4 @@ O Pictus busca combinar simplicidade de utilização com ferramentas cada vez ma
 ---
 
 PICTUS EDITOR
-Um espaço próprio para criar. 💛
+*Um espaço próprio para criar.* 💛
