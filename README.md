@@ -77,5 +77,6 @@ O Pictus busca combinar simplicidade de utilização com ferramentas cada vez ma
 
 ---
 
-PICTUS EDITOR
-*Um espaço próprio para criar.* 💛
+**!AVISO!:**
+
+nenhuma versão funcional presente!
