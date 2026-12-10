@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/cc8e5b84-deb4-4dd2-92ac-417f64061d3f" alt="Banner Pictus" width="100%" />
+<img width="1486" height="496" alt="4 Sem Título_20261210163350" src="https://github.com/user-attachments/assets/5eefde81-3def-43ef-88dc-4f79528429f2" />
 
 **Pictus Editor**
 
