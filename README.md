@@ -76,7 +76,3 @@ Construir um ambiente de criação gráfica independente, personalizável e aces
 O Pictus busca combinar simplicidade de utilização com ferramentas cada vez mais completas, mantendo a liberdade de criação e o controle sobre os próprios arquivos como princípios fundamentais.
 
 ---
-
-**!AVISO!:**
-
-nenhuma versão funcional presente!
